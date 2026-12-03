@@ -2,10 +2,8 @@ name: Update GitAscii
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - gitascii
+  schedule:
+    - cron: '47 1 * * *'
 
 permissions:
   contents: write
