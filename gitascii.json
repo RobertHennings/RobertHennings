@@ -31813,7 +31813,7 @@
         "charset": "standard",
         "detail": "ultra",
         "colorMode": "monochrome",
-        "backgroundColor": "transparent",
+        "backgroundColor": "#ffffff",
         "customWhoami": "Robert"
       },
       "locked": false,
@@ -31873,7 +31873,7 @@
     "padding": 24,
     "themeMode": "auto",
     "templateStyle": "native",
-    "transparentBackground": false
+    "transparentBackground": true
   },
   "templateId": "terminal"
 }
